@@ -1,0 +1,75 @@
+{
+  "reference": "ONB-1003",
+  "submittedOn": "2026-12-09",
+  "customer": {
+    "fullName": "Priya Menon",
+    "dateOfBirth": "1993-06-30",
+    "nationality": "GB",
+    "countryOfResidence": "GB",
+    "email": "priya.menon@example.com"
+  },
+  "identity": {
+    "documentType": "passport",
+    "documentNumber": "SYN-P-4410145",
+    "nameOnDocument": "Priya Nair",
+    "dateOfBirth": "1993-06-30",
+    "issuingCountry": "GB",
+    "expiresOn": "2031-05-14"
+  },
+  "address": {
+    "line1": "3 Orchard Mews",
+    "city": "Sampleton",
+    "postcode": "ZZ1 9LD",
+    "country": "GB"
+  },
+  "employment": {
+    "status": "employed",
+    "employerName": "Calder Primary School (synthetic)",
+    "jobTitle": "Teacher",
+    "annualIncome": 36800
+  },
+  "documents": [
+    {
+      "id": "doc-1",
+      "type": "proof_of_identity",
+      "fileName": "passport.pdf",
+      "legible": true,
+      "issuedOn": "2020-08-03",
+      "nameOnDocument": "Priya Nair"
+    },
+    {
+      "id": "doc-2",
+      "type": "proof_of_address",
+      "fileName": "water-bill.pdf",
+      "legible": true,
+      "issuedOn": "2026-10-20",
+      "nameOnDocument": "Priya Menon",
+      "postcodeOnDocument": "ZZ1 9LD"
+    },
+    {
+      "id": "doc-3",
+      "type": "proof_of_income",
+      "fileName": "payslip-november.pdf",
+      "legible": true,
+      "issuedOn": "2026-11-30",
+      "nameOnDocument": "Priya Menon"
+    },
+    {
+      "id": "doc-4",
+      "type": "name_change_certificate",
+      "fileName": "marriage-certificate.pdf",
+      "legible": true,
+      "issuedOn": "2026-07-18",
+      "nameOnDocument": "Priya Menon",
+      "previousName": "Priya Nair"
+    }
+  ],
+  "riskIndicators": {
+    "sanctionsScreening": "clear",
+    "politicallyExposed": false,
+    "adverseMedia": false,
+    "highRiskJurisdiction": false,
+    "sourceOfFunds": "salary",
+    "expectedMonthlyTurnover": 2400
+  }
+}

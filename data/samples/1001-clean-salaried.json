@@ -1,0 +1,66 @@
+{
+  "reference": "ONB-1001",
+  "submittedOn": "2026-12-07",
+  "customer": {
+    "fullName": "Hannah Whitlock",
+    "dateOfBirth": "1991-03-22",
+    "nationality": "GB",
+    "countryOfResidence": "GB",
+    "email": "hannah.whitlock@example.com"
+  },
+  "identity": {
+    "documentType": "passport",
+    "documentNumber": "SYN-P-4410021",
+    "nameOnDocument": "Hannah Whitlock",
+    "dateOfBirth": "1991-03-22",
+    "issuingCountry": "GB",
+    "expiresOn": "2031-05-14"
+  },
+  "address": {
+    "line1": "14 Larch Row",
+    "city": "Sampleton",
+    "postcode": "ZZ1 4AB",
+    "country": "GB"
+  },
+  "employment": {
+    "status": "employed",
+    "employerName": "Fernhill Logistics (synthetic)",
+    "jobTitle": "Operations planner",
+    "annualIncome": 38500
+  },
+  "documents": [
+    {
+      "id": "doc-1",
+      "type": "proof_of_identity",
+      "fileName": "passport.pdf",
+      "legible": true,
+      "issuedOn": "2021-05-14",
+      "nameOnDocument": "Hannah Whitlock"
+    },
+    {
+      "id": "doc-2",
+      "type": "proof_of_address",
+      "fileName": "council-tax.pdf",
+      "legible": true,
+      "issuedOn": "2026-11-02",
+      "nameOnDocument": "Hannah Whitlock",
+      "postcodeOnDocument": "ZZ1 4AB"
+    },
+    {
+      "id": "doc-3",
+      "type": "proof_of_income",
+      "fileName": "payslip-november.pdf",
+      "legible": true,
+      "issuedOn": "2026-11-28",
+      "nameOnDocument": "Hannah Whitlock"
+    }
+  ],
+  "riskIndicators": {
+    "sanctionsScreening": "clear",
+    "politicallyExposed": false,
+    "adverseMedia": false,
+    "highRiskJurisdiction": false,
+    "sourceOfFunds": "salary",
+    "expectedMonthlyTurnover": 2000
+  }
+}

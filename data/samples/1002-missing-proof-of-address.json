@@ -1,0 +1,58 @@
+{
+  "reference": "ONB-1002",
+  "submittedOn": "2026-12-08",
+  "customer": {
+    "fullName": "Daniel Okoro-Webb",
+    "dateOfBirth": "1987-09-02",
+    "nationality": "GB",
+    "countryOfResidence": "GB",
+    "email": "daniel.okorowebb@example.com"
+  },
+  "identity": {
+    "documentType": "passport",
+    "documentNumber": "SYN-P-4410088",
+    "nameOnDocument": "Daniel Okoro-Webb",
+    "dateOfBirth": "1987-09-02",
+    "issuingCountry": "GB",
+    "expiresOn": "2031-05-14"
+  },
+  "address": {
+    "line1": "Flat 6, 90 Tannery Street",
+    "city": "Mockford",
+    "postcode": "ZZ7 2QT",
+    "country": "GB"
+  },
+  "employment": {
+    "status": "employed",
+    "employerName": "Brightwater Dental (synthetic)",
+    "jobTitle": "Practice manager",
+    "annualIncome": 44200
+  },
+  "documents": [
+    {
+      "id": "doc-1",
+      "type": "proof_of_identity",
+      "fileName": "passport-scan.pdf",
+      "legible": true,
+      "issuedOn": "2022-01-19",
+      "nameOnDocument": "Daniel Okoro-Webb"
+    },
+    {
+      "id": "doc-2",
+      "type": "proof_of_address",
+      "fileName": "energy-bill-photo.jpg",
+      "legible": false,
+      "issuedOn": "2026-11-11",
+      "nameOnDocument": "Daniel Okoro-Webb",
+      "postcodeOnDocument": "ZZ7 2QT"
+    }
+  ],
+  "riskIndicators": {
+    "sanctionsScreening": "clear",
+    "politicallyExposed": false,
+    "adverseMedia": false,
+    "highRiskJurisdiction": false,
+    "sourceOfFunds": "salary",
+    "expectedMonthlyTurnover": 3100
+  }
+}

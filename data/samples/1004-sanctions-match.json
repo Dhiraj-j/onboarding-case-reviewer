@@ -1,0 +1,66 @@
+{
+  "reference": "ONB-1004",
+  "submittedOn": "2026-12-10",
+  "customer": {
+    "fullName": "Lewis Garrick",
+    "dateOfBirth": "1979-01-11",
+    "nationality": "GB",
+    "countryOfResidence": "GB",
+    "email": "lewis.garrick@example.com"
+  },
+  "identity": {
+    "documentType": "passport",
+    "documentNumber": "SYN-P-4410203",
+    "nameOnDocument": "Lewis Garrick",
+    "dateOfBirth": "1979-01-11",
+    "issuingCountry": "GB",
+    "expiresOn": "2031-05-14"
+  },
+  "address": {
+    "line1": "51 Foundry Lane",
+    "city": "Testerby",
+    "postcode": "ZZ4 8HN",
+    "country": "GB"
+  },
+  "employment": {
+    "status": "employed",
+    "employerName": "Northgate Freight (synthetic)",
+    "jobTitle": "Shipping agent",
+    "annualIncome": 52000
+  },
+  "documents": [
+    {
+      "id": "doc-1",
+      "type": "proof_of_identity",
+      "fileName": "passport.pdf",
+      "legible": true,
+      "issuedOn": "2021-02-25",
+      "nameOnDocument": "Lewis Garrick"
+    },
+    {
+      "id": "doc-2",
+      "type": "proof_of_address",
+      "fileName": "bank-letter.pdf",
+      "legible": true,
+      "issuedOn": "2026-11-15",
+      "nameOnDocument": "Lewis Garrick",
+      "postcodeOnDocument": "ZZ4 8HN"
+    },
+    {
+      "id": "doc-3",
+      "type": "proof_of_income",
+      "fileName": "payslip-november.pdf",
+      "legible": true,
+      "issuedOn": "2026-11-27",
+      "nameOnDocument": "Lewis Garrick"
+    }
+  ],
+  "riskIndicators": {
+    "sanctionsScreening": "confirmed_match",
+    "politicallyExposed": false,
+    "adverseMedia": false,
+    "highRiskJurisdiction": false,
+    "sourceOfFunds": "salary",
+    "expectedMonthlyTurnover": 3500
+  }
+}

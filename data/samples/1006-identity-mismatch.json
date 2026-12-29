@@ -1,0 +1,56 @@
+{
+  "reference": "ONB-1006",
+  "submittedOn": "2026-12-14",
+  "customer": {
+    "fullName": "Callum Reid",
+    "dateOfBirth": "1996-04-17",
+    "nationality": "GB",
+    "countryOfResidence": "GB",
+    "email": "callum.reid@example.com"
+  },
+  "identity": {
+    "documentType": "passport",
+    "documentNumber": "SYN-P-4410319",
+    "nameOnDocument": "Owen Hartley",
+    "dateOfBirth": "1988-12-05",
+    "issuingCountry": "GB",
+    "expiresOn": "2026-06-21"
+  },
+  "address": {
+    "line1": "28 Quarry View",
+    "city": "Testerby",
+    "postcode": "ZZ4 1WX",
+    "country": "GB"
+  },
+  "employment": {
+    "status": "not_employed",
+    "annualIncome": 4800
+  },
+  "documents": [
+    {
+      "id": "doc-1",
+      "type": "proof_of_identity",
+      "fileName": "passport.pdf",
+      "legible": true,
+      "issuedOn": "2016-06-21",
+      "nameOnDocument": "Owen Hartley"
+    },
+    {
+      "id": "doc-2",
+      "type": "proof_of_address",
+      "fileName": "phone-bill.pdf",
+      "legible": true,
+      "issuedOn": "2026-11-19",
+      "nameOnDocument": "Callum Reid",
+      "postcodeOnDocument": "ZZ4 6PL"
+    }
+  ],
+  "riskIndicators": {
+    "sanctionsScreening": "clear",
+    "politicallyExposed": false,
+    "adverseMedia": false,
+    "highRiskJurisdiction": false,
+    "sourceOfFunds": "savings",
+    "expectedMonthlyTurnover": 400
+  }
+}
