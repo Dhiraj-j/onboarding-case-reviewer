@@ -167,5 +167,5 @@ function toAttemptError(error: unknown): AttemptError {
 function describe(output: AgentOutputs['recommendation']): string {
   return output.kind === 'follow_up'
     ? `Asked for a follow-up: ${output.question}`
-    : `Recommended ${output.outcome}. ${output.rationale}`;
+    : `Recommended outcome: ${output.outcome}. ${output.rationale}`;
 }

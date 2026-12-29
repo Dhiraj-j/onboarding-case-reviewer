@@ -1,6 +1,7 @@
 import { z } from 'zod';
 
-const isoDate = z.iso.date();
+const isoDate = z.iso.date('Enter a valid date');
+const amount = z.number('Enter an amount').nonnegative('Enter zero or more');
 const country = z.string().regex(/^[A-Z]{2}$/, 'Use a two-letter country code, for example GB');
 const text = (max = 120) => z.string().trim().min(1, 'Required').max(max);
 
@@ -33,17 +34,17 @@ export const Employment = z.discriminatedUnion('status', [
     status: z.literal('employed'),
     employerName: text(),
     jobTitle: text(),
-    annualIncome: z.number().nonnegative(),
+    annualIncome: amount,
   }),
   z.object({
     status: z.literal('self_employed'),
     companyName: text(),
     registrationNumber: text(40),
-    annualIncome: z.number().nonnegative(),
+    annualIncome: amount,
   }),
   z.object({
     status: z.literal('not_employed'),
-    annualIncome: z.number().nonnegative(),
+    annualIncome: amount,
   }),
 ]);
 export type Employment = z.infer<typeof Employment>;
@@ -54,7 +55,7 @@ export const RiskIndicators = z.object({
   adverseMedia: z.boolean(),
   highRiskJurisdiction: z.boolean(),
   sourceOfFunds: z.enum(['salary', 'business_income', 'savings', 'gift', 'unexplained']),
-  expectedMonthlyTurnover: z.number().nonnegative(),
+  expectedMonthlyTurnover: amount,
 });
 export type RiskIndicators = z.infer<typeof RiskIndicators>;
 
@@ -70,7 +71,7 @@ export const OnboardingCase = z
       dateOfBirth: isoDate,
       nationality: country,
       countryOfResidence: country,
-      email: z.email(),
+      email: z.email('Enter a valid email address'),
     }),
     identity: z.object({
       documentType: z.enum(['passport', 'driving_licence', 'national_id']),
