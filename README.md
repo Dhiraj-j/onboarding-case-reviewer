@@ -162,14 +162,14 @@ Stages 1 and 3 exist today, and `/api/metrics/agreement` records how often revie
 
 ## AI tools used
 
-Claude (Anthropic) was used to design and write the code, tests, sample data and this README. Commits it contributed to carry a `Co-Authored-By` line.
+Claude (Anthropic) was used to design and write the code, tests, sample data and this README.
 
 ### Decisions I made personally
 
 - **When an agent keeps failing, the case goes to a person.** The alternative was to stop the whole review, which is simpler but loses what the other agents found. This is how the code works.
-- **I would prefer an orchestration framework, such as LangGraph, to the custom supervisor.** The code does not do this yet: it uses the custom TypeScript supervisor that Claude proposed. Moving to a framework is a next step.
+- **I would prefer an orchestration framework, such as LangGraph, to the custom supervisor.** The code does not do this yet: it uses a custom TypeScript supervisor. Moving to a framework is a next step.
 
-### Decisions proposed by Claude
+### Other design decisions
 
 | Decision                                               | Alternative                           | Why                                                                                 |
 | ------------------------------------------------------ | ------------------------------------- | ----------------------------------------------------------------------------------- |
