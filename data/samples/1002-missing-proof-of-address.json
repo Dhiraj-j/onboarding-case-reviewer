@@ -45,6 +45,14 @@
       "issuedOn": "2026-11-11",
       "nameOnDocument": "Daniel Okoro-Webb",
       "postcodeOnDocument": "ZZ7 2QT"
+    },
+    {
+      "id": "doc-3",
+      "type": "proof_of_income",
+      "fileName": "payslip-november.pdf",
+      "legible": true,
+      "issuedOn": "2026-11-27",
+      "nameOnDocument": "Daniel Okoro-Webb"
     }
   ],
   "riskIndicators": {
