@@ -166,4 +166,16 @@ Claude (Anthropic) was used to design and write the code, tests, sample data and
 
 ### Decisions I made personally
 
-<!-- TODO before submitting: write this section yourself. For each decision, say what you chose, what else you considered and why. -->
+- **When an agent keeps failing, the case goes to a person.** The alternative was to stop the whole review, which is simpler but loses what the other agents found. This is how the code works.
+- **I would prefer an orchestration framework, such as LangGraph, to the custom supervisor.** The code does not do this yet: it uses the custom TypeScript supervisor that Claude proposed. Moving to a framework is a next step.
+
+### Decisions proposed by Claude
+
+| Decision                                               | Alternative                           | Why                                                                                 |
+| ------------------------------------------------------ | ------------------------------------- | ----------------------------------------------------------------------------------- |
+| Custom supervisor with a pure planning function        | A framework such as LangGraph         | The workflow is small, and the stopping rules can be tested without running a model |
+| Only clean, low-risk approvals are automatic           | Automatic rejections too              | Declining a customer is an adverse decision, so a person should make it             |
+| Agents can only recommend; one service changes a case  | Letting an agent call an action       | A wrong or manipulated model can't approve anyone                                   |
+| Model output is checked against facts computed in code | Trusting output that fits the schema  | Output can be well formed and still wrong                                           |
+| Each agent sees only the fields it needs               | Passing the whole case to every agent | Less personal data is exposed, and each agent's role stays clear                    |
+| SQLite, with PostgreSQL planned for production         | PostgreSQL from the start             | It runs with no setup, and the repositories keep SQL in one place                   |
